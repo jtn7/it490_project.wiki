@@ -1,6 +1,6 @@
 # Setting Up the Development Environment
 
-This document outlines the the process of running all the docker containers
+This document outlines the process of running all the docker containers
 needed for the complete project.
 
 * [Frontend](#frontend)
@@ -56,9 +56,9 @@ The above command will give you a bash shell inside the container.
 
 ## Backend
 
-The backend recieves messages from the frontend through RabbitMQ and passes the
+The backend receives messages from the frontend through RabbitMQ and passes the
 message data to the database then sends the response back to the frontend. The
-backend is split up into many php scripts which run in loop. The backend makes
+backend is split up into many PHP scripts which run in a loop. The backend makes
 connections to RabbitMQ, MySQL, and MongoDB.
 
 ### Docker Commands
@@ -69,7 +69,7 @@ docker run --rm -d -v $PWD/back:/step2/back -w /step2/back --name back jtn7/php-
 ```
 
 The above command creates the container for the backend. By using
-`./start.sh` as the container command we run all the php scripts at once.
+`./start.sh` as the container command, we run all the PHP scripts at once.
 
 The `-w` argument changes the default working directory of the container. This
 is so we can refer to `start.sh` using `./`.
@@ -85,7 +85,7 @@ stdin/out.
 
 ## Database
 
-For our database layer we are using two daemons: MySQL and MongoDB. MySQL is
+For our database layer, we are using two daemons: MySQL and MongoDB. MySQL is
 responsible for holding our authentication data and our forums data. MongoDB is
 responsible for holding users' characters and user meta storage/preferences
 as well as things like notifications.
@@ -105,7 +105,7 @@ the SQL script on the daemon.
 docker exec -i mydb mysql -u 'root' -p 'pass' < data.sql
 ```
 
-Alternatively you could mount the SQL script to the container using the `-v`
+Alternatively, you could mount the SQL script to the container using the `-v`
 argument and run the above MySQL command (`mysql -u 'root' -p 'pass' < data.sql`)
 from inside the container's shell. To get access to the shell you can use the
 command below.
@@ -127,13 +127,13 @@ Container Creation:
 docker run --rm -d -p 15672:15672 --name rabbit jtn7/rabbit
 ```
 
-The above command creates the container for rabbitmq and opens up the management
+The above command creates the container for RabbitMQ and opens up the management
 web portal on port `15672`. The default user for RabbitMQ has been removed for
 security.
 
 The admin user for the portal is `rabbitadmin` and the password is `pass`.
 
-If there is a need to access the shell of this container use the command below.
+If there is a need to access the shell of this container, use:
 
 ```
 docker exec -it rabbit sh
