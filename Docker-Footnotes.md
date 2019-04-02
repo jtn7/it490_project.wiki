@@ -75,4 +75,25 @@ To see the current core dump of a container with a daemon running use:
 
 ```docker attach CONTAINER_NAME```
 
+## Updating Docker Images
 
+In the event that a container's image is updated on
+[Docker Hub](https://hub.docker.com), a container may need to be deleted
+and created again using the updated image.
+
+The custom images made for the containers in this project are:
+
+* [jtn7/php-apache](https://cloud.docker.com/u/jtn7/repository/docker/jtn7/php-apache)
+    * [Dockerfile](https://github.com/jtn7/it490_project/blob/development/front/php-apache.dockerfile)
+* [jtn7/php-backend](https://cloud.docker.com/u/jtn7/repository/docker/jtn7/php-backend)
+    * [Dockerfile](https://github.com/jtn7/it490_project/blob/development/back/php-backend.dockerfile)
+* [jtn7/db](https://cloud.docker.com/u/jtn7/repository/docker/jtn7/db)
+    * [Dockerfile](https://github.com/jtn7/it490_project/blob/development/db/db.dockerfile)
+* [jtn7/rabbit](https://cloud.docker.com/u/jtn7/repository/docker/jtn7/rabbit)
+    * [Dockerfile](https://github.com/jtn7/it490_project/blob/development/rabbit/rabbit.dockerfile)
+
+To pull down the updated docker image, use:
+
+```docker pull IMAGE```
+
+> Where `IMAGE` is the name of the image
