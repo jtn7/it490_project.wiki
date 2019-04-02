@@ -1,6 +1,6 @@
 # Docker CLI Footnotes
 The Docker command line interface (CLI) has many tools for operation as well as
-configuration. Below are an explanation of some of them.
+configuration. Below is an explanation of some of them.
 
 ## Creating Containers
 
@@ -18,13 +18,16 @@ mountings, and much more.
 The `--rm` option can be used to delete a container once it is stopped:
 
 The `-d` option is used to run in the background while the `-it` option is
-used to run the container in the foreground. If neither are specified, the
+used to run the container in the foreground. If neither is specified, the
 `IMAGE` decides instead. 
 
 The `-v` option is used to mount a volume onto the container. A volume can
 either be created explicitly using `docker volume create` or implicitly using
 the format `-v VM_PATH:CONTAINER_PATH` (each path must be absolute and not
 relative).
+
+The `-w` option changes the default working directory of the container. This
+option is usually set in the image.
 
 The `-e` option is used to set environment variables inside the container. An
 image may use specifically named environment variables for easy container
@@ -37,7 +40,7 @@ with port forwarding rules.
 
 The `--name` option is used to give a name to the container. This is useful
 for when you want to start or stop a container. If you do not provide a
-name for the container, a name will be generated. With other docker commands
+name for the container, a name will be generated. With other docker commands,
 you can refer to a specific container using its name or hash.
 
 ## Starting and Stopping Containers
@@ -61,7 +64,7 @@ To access the shell of a container or to get an active core dump of a daemon
 one needs to attach the standard input/output of the current shell to that
 of the container.
 
-To enter a shell on a container use:
+To enter a shell on a container, use:
 
 ```docker exec -i -t CONTAINER_NAME```
 
