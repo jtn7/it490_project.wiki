@@ -10,6 +10,7 @@ for more detailed information.
     * [Creating Containers](#creating-containers)
         * [Container Options](#container-options)
     * [Starting & Stopping Containers](#starting-and-stopping-containers)
+    * [Listing Containers](#listing-containers)
     * [Deleting Images & Containers](#deleting-images-and-containers)
     * [Attaching STDIN & STDOUT to a Container](#attaching-stdin-and-stdout-to-a-container)
     * [Updating Docker Images](#updating-docker-images)
@@ -45,10 +46,10 @@ The `-e` option is used to set environment variables inside the container. An
 image may use specifically named environment variables for easy container
 configuration.
 
-The `-p` option is used to bind the port of the VM to a port on the container.
-Once a port is binded whatever is offered on that port can be accessed from
-the default namespace of the VM and alternatively accessed outside of a VM
-with port forwarding rules.
+The `-p` option is used to bind the port of the VM to a port on the container
+in the form of `-p VM_PORT:CONTAINER_PORT`. Once a port is binded whatever is
+offered on that port can be accessed from the default namespace of the VM and
+alternatively accessed outside of a VM with port forwarding rules.
 
 The `--name` option is used to give a name to the container. This is useful
 for when you want to start or stop a container. If you do not provide a
@@ -70,6 +71,17 @@ docker start CONTAINER_NAME
 > Where `CONTAINER_NAME` is the name set on the container through the `--name`
 argument.
 
+## Listing Containers
+### Running Containers
+
+To list the currently running containers, use:
+```docker ps```
+
+### All Containers
+
+To list containers running and non running containers, add the argument `-a`:
+```docker ps -a```
+
 ## Deleting Images and Containers
 
 If you are creating a new container an old container can be deleted to free
@@ -77,7 +89,6 @@ up disk space, keep the persisted container list clean, and free up a name
 that may have been assigned to the container.
 
 To delete a container, use:
-
 ```docker rm CONTAINER_NAME```
 
 > As mentioned earlier in the options section, if a name was not assigned to
@@ -89,7 +100,6 @@ Images can tend to be large, especially if they are based on a distro
 that is not alpine Linux. 
 
 To delete an image, use:
-
 ```docker image rm IMAGE_NAME```
 
 > Images also have a hash and can be referred to that way as well.
@@ -101,14 +111,12 @@ one needs to attach the standard input/output of the current shell to that
 of the container.
 
 To enter a shell on a container, use:
-
-```docker exec -i -t CONTAINER_NAME```
+```docker exec -it CONTAINER_NAME```
 
 The `-i` option to attach the standard input to the container and `-t` to
 attach the standard output.
 
 To see the current core dump of a container with a daemon running use:
-
 ```docker attach CONTAINER_NAME```
 
 ## Updating Docker Images
@@ -129,7 +137,6 @@ The custom images made for the containers in this project are:
     * [Dockerfile](https://github.com/jtn7/it490_project/blob/development/rabbit/rabbit.dockerfile)
 
 To pull down the updated docker image, use:
-
 ```docker pull IMAGE```
 
 > Where `IMAGE` is the name of the image
