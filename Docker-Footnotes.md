@@ -2,6 +2,18 @@
 The Docker command line interface (CLI) has many tools for operation as well as
 configuration. Below is an explanation of some of them.
 
+See the full [Docker CLI documentation](https://docs.docker.com/engine/reference/commandline/cli/)
+for more detailed information.
+
+**Contents:**
+* [Docker CLI Footnotes](#docker-cli-footnotes)
+    * [Creating Containers](#creating-containers)
+        * [Container Options](#container-options)
+    * [Starting & Stopping Containers](#starting-and-stopping-containers)
+    * [Deleting Images & Containers](#deleting-images-and-containers)
+    * [Attaching STDIN & STDOUT to a Container](#attaching-stdin-and-stdout-to-a-container)
+    * [Updating Docker Images](#updating-docker-images)
+
 ## Creating Containers
 
 [Docker `run` reference](https://docs.docker.com/engine/reference/run/)
@@ -58,7 +70,31 @@ docker start CONTAINER_NAME
 > Where `CONTAINER_NAME` is the name set on the container through the `--name`
 argument.
 
-## Attaching STDIN/STDOUT to a Container
+## Deleting Images and Containers
+
+If you are creating a new container an old container can be deleted to free
+up disk space, keep the persisted container list clean, and free up a name
+that may have been assigned to the container.
+
+To delete a container, use:
+
+```docker rm CONTAINER_NAME```
+
+> As mentioned earlier in the options section, if a name was not assigned to
+a container at the time of creation, docker will generate a name and a hash
+for the container. The name or hash can be used to refer to a specific
+container
+
+Images can tend to be large, especially if they are based on a distro
+that is not alpine Linux. 
+
+To delete an image, use:
+
+```docker image rm IMAGE_NAME```
+
+> Images also have a hash and can be referred to that way as well.
+
+## Attaching STDIN and STDOUT to a Container
 
 To access the shell of a container or to get an active core dump of a daemon
 one needs to attach the standard input/output of the current shell to that
