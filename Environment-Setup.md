@@ -3,6 +3,12 @@
 This document outlines the process of running all the docker containers
 needed for the complete project.
 
+See [Docker Footnotes]() for information on docker commands and arguments.
+
+> Note that `$PWD` in the sample commands should evaluate to the absolute path of
+a directory that holds all the files in this repository.
+
+## Contents
 * [Frontend](#frontend)
 	* [Docker Commands](#docker-commands-0)
 * [Backend](#backend)
@@ -11,11 +17,6 @@ needed for the complete project.
 	* [Docker Commands](#docker-commands-2)
 * [Messaging](#messaging)
 	* [Docker Commands](#docker-commands-3)
-
-See [Docker Footnotes]() for information on docker commands and arguments.
-
-> Note that `$PWD` in the sample commands should evaluate to the absolute path of
-a directory that holds all the files in this repository.
 
 ## Frontend
 
@@ -92,6 +93,7 @@ as well as things like notifications.
 
 ### Docker Commands
 
+#### MySQL
 Container Creation:
 ```
 docker run --rm -d -e MYSQL_ROOT_PASSWORD=pass --name mydb jtn7/db
@@ -113,6 +115,15 @@ command below.
 ```
 docker exec -it mydb bash
 ```
+
+#### MongoDB
+Container Creation
+```
+docker run --rm -d -e MONGO_INITDB_ROOT_USERNAME=root MONGO_INITDB_ROOT_PASSWORD=pass --name mymongo mongo:4
+```
+
+The above command creates the mongo container and sets the root username and password.
+> For the security audit this may be changed later.
 
 ## Messaging
 
