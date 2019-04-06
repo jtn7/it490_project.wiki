@@ -104,22 +104,11 @@ docker exec -it rabbit sh
 
 The front end is run from a php/apache container.
 
-Current Pages:
-
-* [Login](https://github.com/jtn7/it490_project/blob/development/front/login.php)
-* [Signup](https://github.com/jtn7/it490_project/blob/development/front/signup.php)
-* [Index](https://github.com/jtn7/it490_project/blob/development/front/index.php)
-* [Character Creation](https://github.com/jtn7/it490_project/blob/development/front/createCharacter.php)
-* [Forums](https://github.com/jtn7/it490_project/blob/development/front/forums.php)
-* [Threads](https://github.com/jtn7/it490_project/blob/development/front/threads.php)
-* [Thread Creation](https://github.com/jtn7/it490_project/blob/development/front/createThread.php)
-* [Replies](https://github.com/jtn7/it490_project/blob/development/front/replies.php)
-
 ### Docker Commands
 
 Container Creation:
 ```
-docker run --rm -d $PWD/frontend.log:/var/log/dnd/frontend.log -v $PWD/front:/var/www/html/front/ -p 80:80 --name front jtn7/php-apache
+docker run --rm -d -v $PWD/frontend.log:/var/log/dnd/frontend.log -v $PWD/front:/var/www/html/front/ -p 80:80 --name front jtn7/php-apache
 ```
 
 The above command is used to create the container for the frontend files (located
