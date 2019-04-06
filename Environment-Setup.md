@@ -146,7 +146,7 @@ docker exec -i mydb mysql -u 'root' -p'pass' < db.sql
 ```
 
 Alternatively, you could mount the SQL script to the container using the `-v`
-argument and run the above MySQL command (`mysql -u 'root' -p 'pass' < db.sql`)
+argument and run the above MySQL command (`mysql -u 'root' -p'pass' < db.sql`)
 from inside the container's shell. To get access to the shell you can use the
 command below.
 
