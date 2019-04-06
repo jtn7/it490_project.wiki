@@ -116,7 +116,7 @@ Current Pages:
 
 Container Creation:
 ```
-docker run --rm -d -v $PWD/front:/var/www/html/front/ -p 80:80 --name front jtn7/php-apache
+docker run --rm -d $PWD/frontend.log:/var/log/dnd/frontend.log -v $PWD/front:/var/www/html/front/ -p 80:80 --name front jtn7/php-apache
 ```
 
 The above command is used to create the container for the frontend files (located
