@@ -119,7 +119,7 @@ docker exec -it mydb bash
 #### MongoDB
 Container Creation
 ```
-docker run --rm -d -e MONGO_INITDB_ROOT_USERNAME=root MONGO_INITDB_ROOT_PASSWORD=pass --name mymongo mongo:4
+docker run --rm -d -e MONGO_INITDB_ROOT_USERNAME=root -e MONGO_INITDB_ROOT_PASSWORD=pass --name mymongo mongo:4
 ```
 
 The above command creates the mongo container and sets the root username and password.
