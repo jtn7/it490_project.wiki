@@ -54,7 +54,7 @@ will create all the necessary tables and users. Use the below command to execute
 the SQL script on the daemon.
 
 ```
-docker exec -i mydb mysql -u 'root' -p'pass' < db.sql
+docker exec -i mydb mysql -u 'root' -p'pass' < db/db.sql
 ```
 
 Alternatively, you could mount the SQL script to the container using the `-v`
