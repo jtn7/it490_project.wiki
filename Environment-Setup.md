@@ -22,14 +22,14 @@ Once you have created your containers **make sure to change the IP addresses** i
 `docker inspect bridge`.
 
 ## Contents
-* [Frontend](#frontend)
-	* [Docker Commands](#docker-commands-0)
-* [Backend](#backend)
-	* [Docker Commands](#docker-commands-1)
 * [Database](#database)
 	* [Docker Commands](#docker-commands-2)
 * [Messaging](#messaging)
 	* [Docker Commands](#docker-commands-3)
+* [Frontend](#frontend)
+	* [Docker Commands](#docker-commands-0)
+* [Backend](#backend)
+	* [Docker Commands](#docker-commands-1)
 
 ## Frontend
 
