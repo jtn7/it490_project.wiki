@@ -58,6 +58,31 @@ docker exec -it front bash
 
 The above command will give you a bash shell inside the container.
 
+## Messaging
+
+This is the messaging layer that is made up of a RabbitMQ container that directs
+messages from the frontend to the backend through various virtual hosts and
+exchanges.
+
+### Docker Commands
+
+Container Creation:
+```
+docker run --rm -d -p 15672:15672 --name rabbit jtn7/rabbit
+```
+
+The above command creates the container for RabbitMQ and opens up the management
+web portal on port `15672`. The default user for RabbitMQ has been removed for
+security.
+
+The admin user for the portal is `rabbitadmin` and the password is `pass`.
+
+If there is a need to access the shell of this container, use:
+
+```
+docker exec -it rabbit sh
+```
+
 ## Backend
 
 The backend receives messages from the frontend through RabbitMQ and passes the
@@ -128,27 +153,3 @@ docker run --rm -d -e MONGO_INITDB_ROOT_USERNAME=root -e MONGO_INITDB_ROOT_PASSW
 The above command creates the mongo container and sets the root username and password.
 > For the security audit this may be changed later.
 
-## Messaging
-
-This is the messaging layer that is made up of a RabbitMQ container that directs
-messages from the frontend to the backend through various virtual hosts and
-exchanges.
-
-### Docker Commands
-
-Container Creation:
-```
-docker run --rm -d -p 15672:15672 --name rabbit jtn7/rabbit
-```
-
-The above command creates the container for RabbitMQ and opens up the management
-web portal on port `15672`. The default user for RabbitMQ has been removed for
-security.
-
-The admin user for the portal is `rabbitadmin` and the password is `pass`.
-
-If there is a need to access the shell of this container, use:
-
-```
-docker exec -it rabbit sh
-```
