@@ -3,6 +3,9 @@
 This document outlines the process of running all the docker containers
 needed for the complete project.
 
+Make sure to *checkout* the branch that you want to run the environment for. The `development`
+branch would be the one with the latest changes and `master` should be the latest production version.
+
 See [Docker Footnotes](https://github.com/jtn7/it490_project/wiki/Docker-Footnotes) for information on docker commands and arguments.
 
 Before you create any of the containers make sure pull the most updated images **once**
