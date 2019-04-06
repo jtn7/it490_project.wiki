@@ -11,7 +11,8 @@ using:
 docker pull jtn7/php-backend 
 docker pull jtn7/php-apache
 docker pull jtn7/rabbit
-docker pull jtn7/db mongo:4
+docker pull jtn7/db
+docker pull mongo:4
 ```
 
 > Note that `$PWD` in the sample commands should evaluate to the absolute path of
