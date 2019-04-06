@@ -21,7 +21,7 @@ docker pull mongo:4
 > Note that `$PWD` in the sample commands should evaluate to the absolute path of
 a directory that holds all the files in this repository.
 
-Once you have created your containers **make sure to change the IP addresses** in `/back/rabbit/RabbitMQConnection`, `/back/databases/*`, and `/front/RPC` with the corresponding IP for the container. To find the IPs of the containers use:
+Once you have created your containers **make sure to change the IP addresses** in `/back/rabbit/RabbitMQConnection.php`, `/back/databases/*.php`, and `/front/RPC.php` with the corresponding IP for the container. To find the IPs of the containers use:
 `docker inspect bridge`.
 
 ## Contents
