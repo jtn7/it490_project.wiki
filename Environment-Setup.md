@@ -5,6 +5,15 @@ needed for the complete project.
 
 See [Docker Footnotes]() for information on docker commands and arguments.
 
+Before you create any of the containers make sure pull the most updated images **once**
+using:
+```
+docker pull jtn7/php-backend 
+docker pull jtn7/php-apache
+docker pull jtn7/rabbit
+docker pull jtn7/db mongo:4
+```
+
 > Note that `$PWD` in the sample commands should evaluate to the absolute path of
 a directory that holds all the files in this repository.
 
