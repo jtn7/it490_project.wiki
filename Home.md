@@ -1,3 +1,3 @@
-Welcome to the it490_project wiki!
+**Welcome to the it490_project wiki!**
 
-Click on any of the page located on the right!
+Click on any of the page, located on the right!
