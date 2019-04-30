@@ -1,5 +1,8 @@
 # List of Pages with Description
 
+### Stand Alone Page
+* homepage.php - It is the homepage & landing page of the website
+
 ### Pages with Plain Header & Footer (not logged on)
 * 404.php - It is the 404 destination page
 * forgot-password.php - It is the password retrieval page that allows people to retrieve their password
