@@ -1,12 +1,12 @@
 # List of Pages with Description
 
-Pages with Plain Header & Footer (not logged on)
+### Pages with Plain Header & Footer (not logged on)
 * 404.php - It is the 404 destination page
 * forgot-password.php - It is the password retrieval page that allows people to retrieve their password
 * login.php - It is the login page
 * signup.php - It is the sign up page that allows people to sign up
 
-Pages with Regular Header & Footer (logged on)
+## Pages with Regular Header & Footer (logged on)
 * blank.php - It is the blank page after logon
 * characters.php - It is the characters page that shows all the characters and option to create a character
 * createCharacter.php - It is the createCharacter page that let people create a character
