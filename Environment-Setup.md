@@ -26,13 +26,13 @@ Once you have created your containers **make sure to change the IP addresses** i
 
 ## Contents
 * [Database](#database)
-	* [Docker Commands](#docker-commands-2)
-* [Messaging](#messaging)
-	* [Docker Commands](#docker-commands-3)
-* [Frontend](#frontend)
 	* [Docker Commands](#docker-commands-0)
-* [Backend](#backend)
+* [Messaging](#messaging)
 	* [Docker Commands](#docker-commands-1)
+* [Frontend](#frontend)
+	* [Docker Commands](#docker-commands-2)
+* [Backend](#backend)
+	* [Docker Commands](#docker-commands-3)
 
 ## Database
 
