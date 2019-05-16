@@ -1,8 +1,11 @@
 Place the service file in the /etc/systemd/system/ directory.
+
 use 'sudo nano /etc/systemd/system/project_startup.service' to edit your file
+
 use 'systemctl status project_startup.service' to check the status of your service.
 
 On line 7, change it to match your project directory.
+
 On lines 10 and 13, change the path to match your docker-compose.yml file.
 
 sudo systemctl enable project_startup.service
